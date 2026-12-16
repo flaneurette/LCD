@@ -1,6 +1,6 @@
 # LCD - Linux Control Dashboard.
 
-<img src="https://raw.githubusercontent.com/activelore/LCD/refs/heads/main/src/images/192x192.png" align="right" style="float:right; margin-right:16px;" >
+<img src="https://raw.githubusercontent.com/flaneurette/LCD/refs/heads/main/src/images/192x192.png" align="right" style="float:right; margin-right:16px;" >
 
 **LCD - Linux Control Dashboard (List > Choose > Do)**
 
@@ -22,7 +22,7 @@ lcd -all       # Show all config files found in /etc
 lcd -q .ext    # Filter by extension, e.g., .yaml, .json, .git
 ```
 
-<img src="https://raw.githubusercontent.com/activelore/LCD/refs/heads/main/src/images/Terminal.png">
+<img src="https://raw.githubusercontent.com/flaneurette/LCD/refs/heads/main/src/images/Terminal.png">
 	
 ### Features
  
@@ -39,7 +39,7 @@ lcd -q .ext    # Filter by extension, e.g., .yaml, .json, .git
 Wget the raw package:
 
 ```
-wget https://github.com/activelore/LCD/raw/refs/heads/main/builds/lcd_1.0-0_all.deb
+wget https://github.com/flaneurette/LCD/raw/refs/heads/main/builds/lcd_1.0-0_all.deb
 ```
 
 Install it:
